@@ -29,12 +29,6 @@ nav_order: 3
     &nbsp;
     <br> 
 
-    <i class="fas fa-briefcase" style="font-size: 1.4em;"></i> &nbsp;
-<a href="https://www.hull.ac.uk/staff-directory/silvio-fanzon">Homepage @ Hull</a>
-<br style="line-height: 1.5rem;"/>
-&nbsp;
-<br>
-
     <div class="social">
       <div class="contact-icons" style="font-size: 2.0em; text-align:left; margin-top:0.8rem;">
         <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" title="LinkedIn" style="margin-right:0.25em;"><i class="fa-brands fa-linkedin"></i></a>
