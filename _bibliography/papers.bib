@@ -1,6 +1,24 @@
 ---
 ---
 
+@article{derebotti2025resolution,
+  title      = {Resolution {{Where It Counts}}: {{Hash-based GPU-Accelerated 3D Reconstruction}} via {{Variance-Adaptive Voxel Grids}}},
+  shorttitle = {Resolution {{Where It Counts}}},
+  author     = {De Rebotti, Lorenzo and Giacomini, Emanuele and Grisetti, Giorgio and Di Giammarino, Luca},
+  year       = 2025,
+  month      = nov,
+  journal    = {ACM Trans. Graph.},
+  issn       = {0730-0301},
+  doi        = {10.1145/3777909},
+  abstract   = {Efficient and scalable 3D surface reconstruction from range data remains a core challenge in computer graphics and vision, particularly in real-time and resource-constrained scenarios. Traditional volumetric methods based on fixed-resolution voxel grids or hierarchical structures like octrees often suffer from memory inefficiency, computational overhead, and a lack of GPU support. We propose a novel variance-adaptive, multi-resolution voxel grid that dynamically adjusts voxel size based on the local variance of signed distance field (SDF) observations. Unlike prior multi-resolution approaches that rely on recursive octree structures, our method leverages a flat spatial hash table to store all voxel blocks, supporting constant-time access and full GPU parallelism. This design enables high memory efficiency, and real-time scalability. We further demonstrate how our representation supports GPU-accelerated rendering through a parallel quad-tree structure for Gaussian Splatting, enabling effective control over splat density. Our open-source CUDA/C++ implementation achieves up to 13× speedup and 4× lower memory usage compared to fixed-resolution baselines, while maintaining on par results in terms of reconstruction accuracy, offering a practical and extensible solution for high-performance 3D reconstruction.},
+  preview    = {derebotti2025resolution.gif},
+  paper      = {https://dl.acm.org/doi/10.1145/3777909},
+  html       = {https://rvp-group.github.io/mrhash/},
+  code       = {https://github.com/rvp-group/mrhash},
+  selected   = {true}
+}
+
+
 @inproceedings{giacomini2025splatloam,
   title      = {Splat-{{LOAM}}: {{Gaussian Splatting LiDAR Odometry}} and {{Mapping}}},
   shorttitle = {Splat-{{LOAM}}},
@@ -29,9 +47,8 @@
   preview   = {derebotti2024structureless.png},
   abstract  = {Global Epipolar Adjustment is an alternative formulation for solving the Bundle Adjustment problem without explicitly considering the points in the map, hence it is structureless. Albeit computationally interesting, this formulation has not found extensive use in robotics applications. In this paper we experimentally analyze the advantages and the shortcomings of GEA and BA. The goal of this work is to characterize the situations when the use of one might be convenient over the other. We made available an open source C++ implementation of all approaches at the time of writing.},
   pdf       = {derebotti2024structureless.pdf},
-  html      = {https://proceedings.i-rim.it/content/details/2024/14731057},
-  selected  = {true}
-}
+  html      = {https://proceedings.i-rim.it/content/details/2024/14731057}
+}  selected  = {true}
 
 
 

@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 # subtitle: PhD student @<a href='https://www.rvp-group.net'>Robots Vision and Perception Group </a>.<br> <a href='https://www.diag.uniroma1.it/en'>Department of Computer, Control, and Management Engineering</a> - Sapienza, University of Rome
 
@@ -29,6 +29,3 @@ latest_posts:
 ---
 
 I am currently a Ph.D. student under Prof. Giorgio Grisetti supervision, in the [Robots Vision and Perception Group](https://www.rvp-group.net), within the [Department of Computer, Control, and Management Engineering - Sapienza University of Rome](https://www.diag.uniroma1.it/en).
-
-I study...
-My recent work focuses on...
