@@ -28,4 +28,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently a Ph.D. student under Prof. Giorgio Grisetti supervision, in the [Robots Vision and Perception Group](https://www.rvp-group.net), within the [Department of Computer, Control, and Management Engineering - Sapienza University of Rome](https://www.diag.uniroma1.it/en).
+I am currently a Ph.D. student supervised by Prof. Giorgio Grisetti in the [Robots Vision and Perception Group](https://www.rvp-group.net), within the [Department of Computer, Control, and Management Engineering - Sapienza University of Rome](https://www.diag.uniroma1.it/en).
+
+From June to November 2026, I was a visiting researcher at the [Theia Lab](https://theialab.ca/), SFU (Vancouver, Canada), hosted by Prof. Andrea Tagliasacchi.
