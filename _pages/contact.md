@@ -16,7 +16,7 @@ nav_order: 3
     <a href="mailto:derebotti@diag.uniroma1.it">derebotti@diag.uniroma1.it</a>
     <br style="line-height: 1.5rem;"/>
     &nbsp;
-    <br>    
+    <br>
 
     <i class="fas fa-map-marker-alt" style="font-size: 1.4em;"></i> &nbsp;
     <a href="https://maps.app.goo.gl/HtkxeEaaVCB588aA7" target="_blank">
@@ -27,7 +27,7 @@ nav_order: 3
     </a>
     <br style="line-height: 1.5rem;"/>
     &nbsp;
-    <br> 
+    <br>
 
     <div class="social">
       <div class="contact-icons" style="font-size: 2.0em; text-align:left; margin-top:0.8rem;">
@@ -38,6 +38,7 @@ nav_order: 3
         <a href="https://github.com/{{ site.data.socials.github_username }}" title="GitHub"><i class="fa-brands fa-github"></i></a>
       </div>
     </div>
+
   </div>
 
  <!-- Right column: Map -->
